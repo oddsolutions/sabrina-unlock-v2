@@ -10,7 +10,7 @@ You are solely responsible for any potential damage(s) caused to your device by 
 
 # Requirements
 
-- Chromecast With Google TV (sabrina) running `UTTC.250917.004` (Security Patch Level: 2025-10-01)
+- Chromecast With Google TV (sabrina) running `UTTC.250917.004` (Security Patch Level: 2025-10-01) or `UTTA.260813.002` (Security Patch Level: 2026-08-01) 
 - A USB-C to C cable - USB-A to C will not work, it cannot provide sufficient power to boot the device to Android
 - A PC running some flavor of 64-bit GNU Linux with `python3` installed
 - `adb`, `fastboot`, & `mke2fs` installed from the [SDK Platform tools](https://developer.android.com/studio/releases/platform-tools)
@@ -57,9 +57,9 @@ I've run the exploit 10 times and it isn't working yet!
 
 # Content
 * /images/: Contains helpful images and dumps from the device
-  * boot.img - The stock `UTTC.250917.004` boot image for recovery or rooting via Magisk
-  * bootloader.img - The stock `UTTC.250917.004` bootloader image for recovery/research
-  * recovery.img - The stock `UTTC.250917.004` recovery image for recovery or reflashing stock images via full OTA
+  * boot.img - The stock `UTTA.260813.002` boot image for recovery or rooting via Magisk
+  * bootloader.img - The stock `UTTA.260813.002` bootloader image for recovery/research
+  * recovery.img - The stock `UTTA.260813.002` recovery image for recovery or reflashing stock images via full OTA
   * env.img.bak - One of my broken devices `env` image in case someone destroys/loses theirs - it has some identifiers like MAC, Serial Number, etc. but I don't care as the board associated to it is broken
 * /scripts/: Scripts used to create the images in this repo and that will be flashed to the device by `unlock.sh`
 * /unlock.sh: Bash script to bootloader unlock CCwGTV 4K (sabrina) devices
