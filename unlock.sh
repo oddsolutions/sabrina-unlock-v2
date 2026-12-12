@@ -14,7 +14,7 @@ DUMP_DEV="$DEV_TMP/env.img"
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 START_PWD="$PWD"
 
-BUILD_REPO="${BUILD_REPO:-https://github.com/k-o-n-t-o-r/ghostlock-sabrina}"
+BUILD_REPO="${BUILD_REPO:-https://github.com/oddsolutions/ghostlock-sabrina}"
 BUILD_DIR="${BUILD_DIR:-$START_PWD/ghostlock-build}"
 NDK_URL="https://dl.google.com/android/repository/android-ndk-r30-linux.zip"
 
