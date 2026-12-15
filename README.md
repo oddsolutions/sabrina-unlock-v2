@@ -19,13 +19,15 @@ You are solely responsible for any potential damage(s) caused to your device by 
 
 Can I flash LineageOS once I do this?
 
-- **NO**
+- **Yes!**
+  You can find installation instructions [here](https://wiki.lineageos.org/devices/sabrina/).
+
   **Important Note:** Do **not** try to flash LineageOS 22.2 build on the device in this state! You _will_ brick.
   LineageOS 22.2 `sabrina` builds is designed for the older Android 12 bootloader, and as such flashes the matching bootloader.
 
   Anti-Rollback (ARB) **will brick your device** if you flash LineageOS 22.2 builds.
 
-  We are actively working on LineageOS 24.0 utilizing the Android 14 bootloader and Linux 5.15, but it is not ready yet - no ETA either.
+  Only LineageO 24.0 builds will function as expected.
 
 Does unlocking the bootloader void my warranty on this device?
 
